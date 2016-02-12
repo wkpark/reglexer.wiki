@@ -1,1 +1,1 @@
-Welcome to the reglexer wiki!
+Welcome to the [[RegLexer]] wiki!
